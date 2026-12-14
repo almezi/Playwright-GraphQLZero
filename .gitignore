@@ -1,3 +1,28 @@
-node_modules
-reports
+# Dependencies
+node_modules/
+
+# Generated test reports (Cucumber HTML/JSON)
+reports/
+
+# Environment (keep .env.example)
 .env
+.env.*
+!.env.example
+
+# TypeScript / tool caches
+*.tsbuildinfo
+.eslintcache
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Editor and OS (machine-specific, e.g. .vscode/settings.json has a local ripgrep path)
+.vscode/
+.idea/
+.DS_Store
